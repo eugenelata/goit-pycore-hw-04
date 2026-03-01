@@ -1,0 +1,7 @@
+Alex Korp,3000
+Nikita Borisenko,2000
+Sitarama Raju,1000
+Eugene Klein,1500
+Anna Max,2200
+John Sinna,2700
+Mike Skla,2950
